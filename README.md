@@ -1,0 +1,2 @@
+Aqui eu desenvolvi um site moderno e responsivo, aonde fala um pouco sobre mim e os principais objetivos, que consiste em um serviço de criação de outros sites, para profissionais autônomos que ainda não tem um site próprio (independente).
+Em breve irei atualizá-lo, entretanto deixei informações básicas sobre o meu projeto, com o intuito em demonstrar a minha paixão como Desenvolvedor Front-End (web), e nisso,  desenvolver ainda mais os meus conhecimentos na área de tecnologia, buscando criar experiências digitais boas e inovadoras.
